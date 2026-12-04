@@ -85,10 +85,11 @@ PINS = {
     "huggingface-hub": "0.34.4",
 }
 OURO_REV = "fcfcfbc429c7b10ee73dfc718033351d8936d2a8"
+OURO_2_6B_REV = "1ed04250da1a9936042725d302e81c8fa2ab5abd"
 # revision None resolves "main" to a commit on the first run; resume reuses the recorded commit.
 MODELS = {
     "ouro-1.4b": {"kind": "ouro", "repo": "ByteDance/Ouro-1.4B", "revision": OURO_REV, "loops": 4},
-    "ouro-2.6b": {"kind": "ouro", "repo": "ByteDance/Ouro-2.6B", "revision": None, "loops": 4},
+    "ouro-2.6b": {"kind": "ouro", "repo": "ByteDance/Ouro-2.6B", "revision": OURO_2_6B_REV, "loops": 4},
     "qwen3-4b-loop": {"kind": "retro", "repo": "Qwen/Qwen3-4B-Base", "revision": None, "loops": 8,
                       "window": [16, 19], "damping": 8},
     "qwen3-8b-loop": {"kind": "retro", "repo": "Qwen/Qwen3-8B-Base", "revision": None, "loops": 8,
@@ -1042,7 +1043,7 @@ def suite_report(args, plan, rec, benches):
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--model", required=True, choices=tuple(MODELS))
-    parser.add_argument("--revision", help="Checkpoint commit; default: pinned for Ouro-1.4B, else main resolved")
+    parser.add_argument("--revision", help="Checkpoint commit; default: pinned for Ouro models, else main resolved")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--resume", action="store_true", help="Continue or extend a run in --out")
     parser.add_argument("--phase", choices=("all", "score", "eval"), default="all")
