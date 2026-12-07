@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 CoreWeave, Inc.
+# SPDX-License-Identifier: Apache-2.0
+# SPDX-PackageName: looped_language_models
+
 """Pruning and LoopCD for Huginn-0125 (tomg-group-umd/huginn-0125). Reuses looped_suite.py from the same directory.
 
 Model: 2-layer prelude, 4-layer core run R = 32 times, 2-layer coda. Loop k: s_k = core(adapter([s_{k-1}, e])), with

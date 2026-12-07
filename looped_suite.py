@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 CoreWeave, Inc.
+# SPDX-License-Identifier: Apache-2.0
+# SPDX-PackageName: looped_language_models
+
 """Pruning and LoopCD for Ouro-1.4B, Ouro-2.6B, training-free looped Qwen3-4B/8B and their dense Qwen3 controls.
 
 Models (--model), one run directory per model:

@@ -1,0 +1,25 @@
+version = 1
+SPDX-PackageName = "looped_language_models"
+SPDX-PackageSupplier = "CoreWeave, Inc."
+SPDX-PackageDownloadLocation = "https://github.com/wandb/looped_language_models"
+
+[[annotations]]
+path = [".github/CODEOWNERS", "CLA.md", "CONTRIBUTING.md", "README.md", "requirements.txt"]
+# The CLA contains a "Copyright License" section heading that REUSE would
+# otherwise read as the copyright holder.
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CoreWeave, Inc."
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 CoreWeave, Inc."
+SPDX-License-Identifier = "Apache-2.0"
+
+# The Python template from github/gitignore is CC0. The project-specific
+# ignore rules at the top were added under this repository's Apache license.
+[[annotations]]
+path = ".gitignore"
+SPDX-FileCopyrightText = ["github/gitignore contributors", "2026 CoreWeave, Inc."]
+SPDX-License-Identifier = "CC0-1.0 AND Apache-2.0"
