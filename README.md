@@ -1,6 +1,7 @@
 # Pruning Looped Language Models
 
-Experiments on pruning looped language models. Two scripts reproduce all the numbers reported in the paper:
+This repository contains research code for reproducing the experiments in *The Cost of Pruning Looped Language Models* by Aakash Kumar Nain, Ayush Thakur, and Anmol Sharma, all affiliated with CoreWeave.
+
 `looped_suite.py` covers the Ouro and Qwen-3 models, and `huginn_suite.py` covers Huginn.
 
 ## Set up
@@ -78,3 +79,16 @@ accelerate launch --num_processes 8 huginn_suite.py --out runs/huginn-bos-on --b
 ```
 
 **Note:** If you run out of GPU memory in the Taylor+ pass, add `--taylor-device cpu` to the command.
+
+## Citation
+
+If you use this code in your research, please cite the accompanying manuscript.
+
+```bibtex
+@unpublished{nain2026cost,
+  author = {Nain, Aakash Kumar and Thakur, Ayush and Sharma, Anmol},
+  title  = {The Cost of Pruning Looped Language Models},
+  year   = {2026},
+  note   = {Manuscript}
+}
+```
