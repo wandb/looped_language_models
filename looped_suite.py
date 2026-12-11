@@ -85,7 +85,7 @@ PINS = {
     "transformers": "4.55.4",
     "accelerate": "1.15.0",
     "lm-eval": "0.4.13",
-    "datasets": "4.4.1",
+    "datasets": "5.0.1",
     "huggingface-hub": "0.34.4",
 }
 OURO_REV = "fcfcfbc429c7b10ee73dfc718033351d8936d2a8"
