@@ -17,8 +17,10 @@ uv venv --python=3.13
 source .venv/bin/activate
 
 # 3. Install dependencies from the requirements file
-uv pip install -r requirements.txt
+uv pip install -r requirements.txt --excludes uv-excludes.txt
 ```
+
+The setup excludes `sqlitedict`, which `lm-eval` uses only for its optional on-disk response cache. Both benchmark scripts score directly and save their results as JSON. Use a fresh virtual environment if you installed the previous requirements.
 
 
 ## Reproducing the results

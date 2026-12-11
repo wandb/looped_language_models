@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# SPDX-FileCopyrightText: 2026 CoreWeave, Inc.
+
+# Used only by lm-eval's optional disk response cache.
+sqlitedict
